@@ -4,7 +4,7 @@ print("1.addition")
 print("2.subtraction")
 print("3.multiplication")
 print("4.division")
-c=int(input("select the operator"))
+c=int(input("select the operator no."))
 if c==1:
     print("the sum is",a+b)
 elif c==2:
